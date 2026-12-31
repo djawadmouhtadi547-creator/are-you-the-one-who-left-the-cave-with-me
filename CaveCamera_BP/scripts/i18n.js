@@ -215,9 +215,9 @@ const STR = {
     ar: "تحتاج لقطة المسار إلى نقطتَي كاميرا على الأقل في المشهد.",
   },
   "take.busy": { en: "A shot is already running. Stop it first.", ar: "هناك لقطة قيد التشغيل. أوقفها أولًا." },
-  "take.begin": {
-    en: "🎬 Take #{0} — \"{1}\" · {2}s · press Sneak to cancel",
-    ar: "🎬 اللقطة #{0} — «{1}» · {2} ث · اضغط Sneak للإلغاء",
+  "take.subtitle": {
+    en: "{0} · {1}s · press Sneak to cancel",
+    ar: "{0} · {1} ث · اضغط Sneak للإلغاء",
   },
   "take.done": {
     en: "✅ Take #{0} saved to the log: \"{1}\", {2}s.",

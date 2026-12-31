@@ -103,15 +103,13 @@ export function startShot(player, scene, mode) {
   } catch (e) {}
   st.active = a;
   if (mode === "take") {
-    sendChat(
-      player,
-      t(
-        store.getLang(player) || "en",
-        "take.begin",
-        store.getTakeCount(player) + 1,
-        a.scene.name,
-        fmtDur(a.scene.duration)
-      )
+    // Shown only on the countdown title, never as chat, so nothing is on
+    // screen once the take itself starts.
+    a.subtitle = t(
+      store.getLang(player) || "en",
+      "take.subtitle",
+      a.scene.name,
+      fmtDur(a.scene.duration)
     );
   }
   a.runId = system.runInterval(() => shotTick(player), 1);
@@ -136,6 +134,7 @@ function shotTick(player) {
           fadeInDuration: 0,
           stayDuration: 15,
           fadeOutDuration: 5,
+          subtitle: "§7" + (a.subtitle || ""),
         });
       } catch (e) {}
     }
