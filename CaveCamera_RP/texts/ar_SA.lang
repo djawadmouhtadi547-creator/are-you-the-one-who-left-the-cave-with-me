@@ -1,0 +1,7 @@
+pack.name=هل أنت من خرج من الكهف معي؟
+pack.description=أدوات مخرج سينمائية لأجواء الرعب في الكهف مع شخصية الظل الأسود. كاميرا المخرج: كل أدوات الكاميرا. قناع الظل: تسجيل أداء الظل.
+item.cave:directors_camera=كاميرا المخرج
+item.cave:directors_camera.name=كاميرا المخرج
+item.cave:shadow_mask=قناع الظل
+item.cave:shadow_mask.name=قناع الظل
+entity.cave:shadow.name=الظل

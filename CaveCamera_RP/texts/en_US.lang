@@ -1,0 +1,7 @@
+pack.name=Are You the One Who Left the Cave With Me?
+pack.description=Cinematic cave-horror camera director and a black shadow performer. Director's Camera: all camera tools. Shadow Mask: record the shadow's performance.
+item.cave:directors_camera=Director's Camera
+item.cave:directors_camera.name=Director's Camera
+item.cave:shadow_mask=Shadow Mask
+item.cave:shadow_mask.name=Shadow Mask
+entity.cave:shadow.name=The Shadow

@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "cave_camera",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "cave_directors_camera": {
+      "textures": "textures/items/directors_camera"
+    },
+    "cave_shadow_mask": {
+      "textures": "textures/items/shadow_mask"
+    }
+  }
+}

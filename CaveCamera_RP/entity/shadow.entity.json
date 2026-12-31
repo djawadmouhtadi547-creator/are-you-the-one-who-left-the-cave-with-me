@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "cave:shadow",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shadow"
+      },
+      "geometry": {
+        "default": "geometry.cave.shadow"
+      },
+      "animations": {
+        "pose": "animation.cave.shadow.pose"
+      },
+      "scripts": {
+        "animate": ["pose"]
+      },
+      "render_controllers": ["controller.render.cave.shadow"]
+    }
+  }
+}
